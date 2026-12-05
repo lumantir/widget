@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://lumantir.com"><img src="https://lumantir.com/badge/world-risk.svg" alt="World risk"></a>
-  <a href="https://lumantir.com"><img src="https://lumantir.com/badge/hormuz.svg" alt="Ships waiting at Hormuz"></a>
+  <a href="https://lumantir.com"><img src="https://lumantir.com/badge/ships-live.svg" alt="Ships live"></a>
   <a href="https://lumantir.com"><img src="https://lumantir.com/badge/conflicts.svg" alt="Countries in conflict"></a>
 </p>
 
@@ -42,11 +42,11 @@ The card appears right where the tag is and refreshes by itself every 5 minutes.
 ```html
 <script src="https://lumantir.com/widget.js" data-type="risk" async></script>
 <script src="https://lumantir.com/widget.js" data-type="markets" async></script>
-<script src="https://lumantir.com/widget.js" data-type="strait" data-id="suez" async></script>
+<script src="https://lumantir.com/widget.js" data-type="strait" data-id="malacca" async></script>
 ```
 
-Strait and port ids: `hormuz`, `bab-el-mandeb`, `suez`, `panama`, `malacca`, `bosphorus`, `rotterdam`, `shanghai`,
-`singapore`, `los-angeles` and every other id listed in [lumantir/badges](https://github.com/lumantir/badges#straits-and-ports).
+Strait and port ids: `panama`, `malacca`, `bosphorus`, `rotterdam`, `antwerp`, `piraeus`, `singapore`, `los-angeles`,
+`hormuz`, `suez` and every other id listed in [lumantir/badges](https://github.com/lumantir/badges#straits-and-ports).
 
 ## Several cards on one page
 
@@ -54,7 +54,7 @@ Load the script once and mark where each card goes:
 
 ```html
 <div class="lumantir-widget" data-type="ships"></div>
-<div class="lumantir-widget" data-type="strait" data-id="bab-el-mandeb"></div>
+<div class="lumantir-widget" data-type="strait" data-id="rotterdam"></div>
 <script src="https://lumantir.com/widget.js" async></script>
 ```
 
@@ -72,14 +72,14 @@ No script allowed (Notion, some site builders, strict CSP)? Use the page directl
 | `https://lumantir.com/embed/ships` | 200 px |
 | `https://lumantir.com/embed/risk` | 200 px |
 | `https://lumantir.com/embed/markets` | 200 px |
-| `https://lumantir.com/embed/strait?id=hormuz` | 200 px |
+| `https://lumantir.com/embed/strait?id=panama` | 200 px |
 
 ## Options
 
 | Attribute | Default | |
 |---|---|---|
 | `data-type` | `ships` | `ships`, `risk`, `markets` or `strait` |
-| `data-id` | `hormuz` | strait or port, for `data-type="strait"` |
+| `data-id` | `panama` | strait or port, for `data-type="strait"` |
 | `data-width` | `420` | maximum width in pixels (the card shrinks on small screens) |
 
 ## How it behaves
