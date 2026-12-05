@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumantir widget · all types</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #0F0E0D; color: #A6A39C; margin: 0; padding: 32px 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; max-width: 900px; margin: 0 auto; }
+    h2 { font-size: 14px; color: #A6A39C; font-weight: 300; letter-spacing: .02em; margin: 0 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="grid">
+    <section><h2>Ships and aircraft</h2><div class="lumantir-widget" data-type="ships"></div></section>
+    <section><h2>World risk</h2><div class="lumantir-widget" data-type="risk"></div></section>
+    <section><h2>Markets</h2><div class="lumantir-widget" data-type="markets"></div></section>
+    <section><h2>Strait of Hormuz</h2><div class="lumantir-widget" data-type="strait" data-id="hormuz"></div></section>
+    <section><h2>Suez Canal</h2><div class="lumantir-widget" data-type="strait" data-id="suez"></div></section>
+    <section><h2>Port of Rotterdam</h2><div class="lumantir-widget" data-type="strait" data-id="rotterdam"></div></section>
+  </div>
+  <script src="https://lumantir.com/widget.js" async></script>
+</body>
+</html>
