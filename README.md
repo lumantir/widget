@@ -1,6 +1,9 @@
 <p align="center">
-  <a href="https://lumantir.com"><img src="assets/banner.svg" width="100%" alt="LUMANTIR · Live widget"></a>
+  <a href="https://lumantir.com"><img src="https://raw.githubusercontent.com/lumantir/.github/main/assets/olho.gif" width="88" alt="Lumantir"></a>
 </p>
+
+<h1 align="center">L U M A N T I R</h1>
+<p align="center"><b>Live widget</b><br><sub>The world, live, on any website</sub></p>
 
 <p align="center">
   A dark live card with the world's numbers for any website, blog or dashboard.<br>
